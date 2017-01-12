@@ -4,8 +4,6 @@ Esse serviço compreende a recepção do Lote de até 3 (três) RPS (Registro de
 
 ### Gerando o Lote RPS
 
-Veja um exemplo de geração de um RPS com dados fictícios
-
 ```java
 RpsTomadorEndereco endereco = new TomadorEnderecoBuilder()
         .comLogradouro("Rua Teste")

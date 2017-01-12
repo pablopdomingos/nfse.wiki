@@ -84,7 +84,7 @@ Para a comunicação com o WebService da prefeitura é necessário gerar o arqui
 FileUtils.writeByteArrayToFile(new File("c:/certificado/nfse-bh.cacerts"), NFSeGeraCadeiaCertificados.geraCadeiaCertificados("senha"));
 ```
 
-### Enviando RPS para prefeitura
+### Enviando Lote de RPS para prefeitura
 
 ```java
 String nfseEmitida = WSPrefeitura.enviaLoteRps(xmlAssinado, config);

@@ -1,6 +1,6 @@
 ## Consulta Situação de Lote de NFS-e
 
-Esse serviço permite obter as NFS-e que foram geradas a partir do Lote de RPS enviado, quando o processamento ocorrer sem problemas; ou obter a lista de erros e/ou inconsistências encontradas nos RPS.
+Esse serviço efetua a consulta da situação de um Lote de RPS já enviado.
 
 ### Gerando a consulta de Situação de Lote
 

@@ -27,5 +27,5 @@ CertificadoConfig config = new CertificadoConfigBuilder(TipoCertificado.A3_TOKEN
 ### Enviando Consulta para prefeitura
 
 ```java
-String nfseEmitida = WSPrefeitura.consultaNFSe(xml, config);
+String nfseRetornada = WSPrefeitura.consultaNFSe(xml, config);
 ```

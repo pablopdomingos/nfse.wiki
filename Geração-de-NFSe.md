@@ -2,7 +2,7 @@
 
 Esse serviço compreende a recepção do Lote de até 3 (três) RPS (Registro de Prestação de Serviços).
 
-### Gerando o Lote RPS
+### Gerando o RPS
 
 ```java
 RpsTomadorEndereco endereco = new TomadorEnderecoBuilder()

@@ -2,7 +2,7 @@
 
 Esse serviço permite obter as NFS-e que foram geradas a partir do Lote de RPS enviado, quando o processamento ocorrer sem problemas; ou obter a lista de erros e/ou inconsistências encontradas nos RPS.
 
-### Gerando a consulta de Lote
+### Gerando a consulta de Situação de Lote
 
 ```java
 RpsPrestador prestador = new PrestadorBuilder("cnpjPrestador")

@@ -10,6 +10,10 @@ CertificadoConfig config = new CertificadoConfigBuilder(TipoCertificado.A1, "sen
             .comCaminhoCadeiaDeCertificados("c:/certificado/nfse-bh.cacerts")
             .comAmbiente(NFSeAmbiente.HOMOLOGACAO)
             .build();
+
+AssinaturaDigital assinatura = new AssinaturaDigital(config);
+        
+String xmlAssinado = assinatura.assinarXML(xml), config);
 ```
 
 ### Certificado A3 Token
@@ -19,6 +23,10 @@ CertificadoConfig config = new CertificadoConfigBuilder(TipoCertificado.A3_TOKEN
             .comCaminhoCadeiaDeCertificados("c:/certificado/nfse-bh.cacerts")
             .comAmbiente(NFSeAmbiente.HOMOLOGACAO)
             .build();
+
+AssinaturaDigital assinatura = new AssinaturaDigital(config);
+        
+String xmlAssinado = assinatura.assinarXML(xml), config);
 ```
 
 ### Certificado A3 Cartão
@@ -28,4 +36,8 @@ CertificadoConfig config = new CertificadoConfigBuilder(TipoCertificado.A3_CARD,
             .comCaminhoCadeiaDeCertificados("c:/certificado/nfse-bh.cacerts")
             .comAmbiente(NFSeAmbiente.HOMOLOGACAO)
             .build();
+
+AssinaturaDigital assinatura = new AssinaturaDigital(config);
+        
+String xmlAssinado = assinatura.assinarXML(xml), config);
 ```

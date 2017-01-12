@@ -26,5 +26,5 @@ CertificadoConfig config = new CertificadoConfigBuilder(TipoCertificado.A3_TOKEN
 ### Enviando Consulta para prefeitura
 
 ```java
-String loteRetornado = WSPrefeitura.consultaLote(xml, config);
+String situacaoLoteRetornado = WSPrefeitura.consultaSituacaoLoteRps(xml, config);
 ```

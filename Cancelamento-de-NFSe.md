@@ -15,7 +15,7 @@ NFSeIdentificacao identificacaoNFSe = new IdentificacaoNFSeBuilder()
           .build();
       
 NFSeInfPedidoCancelamento infCancelamento = new PedidoCancelamentoInfBuilder()
-          .comCodigoCancelamento("2")
+          .comCodigoCancelamento(CodigoCancelamento.SERVICO_NAO_CONCLUIDO)
           .comNFSeIdentificacao(identificacaoNFSe)
           .build();
       

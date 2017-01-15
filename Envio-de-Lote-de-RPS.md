@@ -65,24 +65,11 @@ String xml = loteRpsEnvio.converterParaXml();
 
 ### Assinando o XML
 
-Para assinar o XML você precisará de um certificado digital A1 ou A3.
-
-```java
-CertificadoConfig config = new CertificadoConfigBuilder(TipoCertificado.A3_TOKEN, "senhaCertificado")
-            .comAmbiente(NFSeAmbiente.PRODUCAO).build();
-        
-AssinaturaDigital assinatura = new AssinaturaDigital(config);
-
-String xmlAssinado = assinatura.assinarXML(xml);
-```
+Veja na página de [assinatura de XML com certificado digital](https://github.com/pablopdomingos/nfse/wiki/Assinar-XML-com-certificado-digital)
 
 ### Gerando cadeia de certificados da prefeitura de BH
 
-Para a comunicação com o WebService da prefeitura é necessário gerar o arquivo que contém a cadeia de certificados.
-
-```java
-FileUtils.writeByteArrayToFile(new File("c:/certificado/nfse-bh.cacerts"), NFSeGeraCadeiaCertificados.geraCadeiaCertificados("senha"));
-```
+Veja como [gerae arquivo de Cadeia de Certificados](https://github.com/pablopdomingos/nfse/wiki/Gerar-cadeia-de-certificados-da-PBH)
 
 ### Enviando Lote de RPS para prefeitura
 

@@ -65,16 +65,7 @@ String xml = nfseEnvio.converterParaXml();
 
 ### Assinando o XML
 
-Para assinar o XML você precisará de um certificado digital A1 ou A3.
-
-```java
-CertificadoConfig config = new CertificadoConfigBuilder(TipoCertificado.A3_TOKEN, "senhaCertificado")
-            .comAmbiente(NFSeAmbiente.PRODUCAO).build();
-        
-AssinaturaDigital assinatura = new AssinaturaDigital(config);
-
-String xmlAssinado = assinatura.assinarXML(xml);
-```
+Veja na página de [assinatura de XML com certificado digital](https://github.com/pablopdomingos/nfse/wiki/Assinar-XML-com-certificado-digital)
 
 ### Gerando cadeia de certificados da prefeitura de BH
 

@@ -69,7 +69,7 @@ Veja na página de [assinatura de XML com certificado digital](https://github.co
 
 ### Gerando cadeia de certificados da prefeitura de BH
 
-Veja como [gerae arquivo de Cadeia de Certificados](https://github.com/pablopdomingos/nfse/wiki/Gerar-cadeia-de-certificados-da-PBH)
+Veja como [gerar arquivo de Cadeia de Certificados](https://github.com/pablopdomingos/nfse/wiki/Gerar-cadeia-de-certificados-da-PBH)
 
 ### Enviando Lote de RPS para prefeitura
 

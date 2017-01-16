@@ -69,11 +69,8 @@ Veja na página de [assinatura de XML com certificado digital](https://github.co
 
 ### Gerando cadeia de certificados da prefeitura de BH
 
-Para a comunicação com o WebService da prefeitura é necessário gerar o arquivo que contém a cadeia de certificados.
+Veja como [gerar arquivo de Cadeia de Certificados](https://github.com/pablopdomingos/nfse/wiki/Gerar-cadeia-de-certificados-da-PBH)
 
-```java
-FileUtils.writeByteArrayToFile(new File("c:/certificado/nfse-bh.cacerts"), NFSeGeraCadeiaCertificados.geraCadeiaCertificados("senha"));
-```
 
 ### Enviando RPS para prefeitura
 

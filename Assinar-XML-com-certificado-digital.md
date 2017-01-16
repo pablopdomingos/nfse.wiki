@@ -39,5 +39,5 @@ CertificadoConfig config = new CertificadoConfigBuilder(TipoCertificado.A3_CARD,
 
 AssinaturaDigital assinatura = new AssinaturaDigital(config);
         
-String xmlAssinado = assinatura.assinarXML(xml), config);
+String xmlAssinado = assinatura.assinarXML(xml);
 ```

@@ -13,7 +13,7 @@ CertificadoConfig config = new CertificadoConfigBuilder(TipoCertificado.A1, "sen
 
 AssinaturaDigital assinatura = new AssinaturaDigital(config);
         
-String xmlAssinado = assinatura.assinarXML(xml), config);
+String xmlAssinado = assinatura.assinarXML(xml);
 ```
 
 ### Certificado A3 Token
@@ -26,7 +26,7 @@ CertificadoConfig config = new CertificadoConfigBuilder(TipoCertificado.A3_TOKEN
 
 AssinaturaDigital assinatura = new AssinaturaDigital(config);
         
-String xmlAssinado = assinatura.assinarXML(xml), config);
+String xmlAssinado = assinatura.assinarXML(xml);
 ```
 
 ### Certificado A3 Cartão
